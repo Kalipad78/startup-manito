@@ -1,0 +1,5 @@
+{
+  "name": "Startup Manito",
+  "description": "A Manito (Secret Santa) application designed for startup founders in an incubation center, featuring AI-powered gift recommendations and mission generation based on user profiles.",
+  "requestFramePermissions": []
+}
